@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Conductores y Automóviles</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Conductores y Automóviles</h1>
+
+  <section>
+    <h2>Conductores</h2>
+    <button id="btn-conductores">GET /conductores</button>
+    <div id="resultado-conductores" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Automóviles</h2>
+    <button id="btn-automoviles">GET /automoviles</button>
+    <div id="resultado-automoviles" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Conductores sin auto (menores de edad indicada)</h2>
+    <input type="number" id="input-edad" placeholder="Edad" />
+    <button id="btn-conductoressinauto">GET /conductoressinauto</button>
+    <div id="resultado-conductoressinauto" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Solitos (sin pareja)</h2>
+    <button id="btn-solitos">GET /solitos</button>
+    <div id="resultado-solitos" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Buscar auto por patente</h2>
+    <input type="text" id="input-patente" placeholder="Patente exacta" />
+    <button id="btn-patente">GET /auto?patente=</button>
+    <div id="resultado-patente" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Buscar autos por inicio de patente</h2>
+    <input type="text" id="input-iniciopatente" placeholder="Letra inicial" maxlength="1" />
+    <button id="btn-iniciopatente">GET /auto?iniciopatente=</button>
+    <div id="resultado-iniciopatente" class="resultado"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
